@@ -14,6 +14,14 @@ The courtyard uses a built-in, rule-based **offline NPC AI** written in GDScript
 
 **A sincere thank you to Serhii Snitsaruk and all LimboAI contributors** for making their excellent MIT-licensed Godot AI framework available to the community. LimboAI is their project, not ours. No LimboAI binaries or third-party assets are bundled in this release. See the [installation guide and upstream license notices](docs/LIMBOAI.md) and [our introduction and thank-you on the LimboAI forum](https://github.com/limbonaut/limboai/discussions/490).
 
+## Screenshots and illustrated guide
+
+[![NPC Maker workshop: edit a generated character's appearance, profession and personality](media/en/04-workshop.jpg)](docs/npc-maker-quickstart.md)
+
+[Read the illustrated step-by-step guide](docs/npc-maker-quickstart.md) | [Watch the 84-second walkthrough (MP4)](media/en/npc-maker-en.mp4) | [Captions (VTT)](media/en/npc-maker-en.vtt)
+
+Captured from the public 0.6.1 RC1 project running in Godot 4.8 on Windows; the video is a guided Movie Maker recording, not a real-time performance benchmark. The guide documents the embedded Group view overlap and the separate scene workaround.
+
 ## Quickstart
 
 1. Install Godot 4.8 Standard separately. Extract the archive to a new writable directory. Keep the directory layout intact.

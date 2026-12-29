@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.833
+Press F5 to open the yard. Jule is already on her way.
+
+00:00:03.833 --> 00:00:07.233
+Choose Follow to move the camera closer to Jule.
+
+00:00:07.233 --> 00:00:11.833
+Details shows her household, current task and work history.
+
+00:00:11.833 --> 00:00:15.833
+Linn can learn a trade. Press 3 to choose Farming.
+
+00:00:15.833 --> 00:00:21.167
+Save the yard. Let the clock run, then choose Load.
+
+00:00:21.167 --> 00:00:24.533
+Open Workshop. The yard pauses while you edit.
+
+00:00:24.533 --> 00:00:27.967
+Seed 84 gives us Alva. Drag to turn her and scroll to zoom.
+
+00:00:27.967 --> 00:00:30.800
+Try a Doublet, then pick a new Cloth color.
+
+00:00:30.800 --> 00:00:35.467
+Raise Curiosity to 82. Set Role share to 60%.
+
+00:00:35.467 --> 00:00:39.433
+Choose Foxfolk under Species, then Arctic fox under Variant.
+
+00:00:39.433 --> 00:00:43.133
+Select Cold for a fur collar. Watch the outfit change.
+
+00:00:43.133 --> 00:00:46.667
+Switch from Idle to Walk and rotate the preview.
+
+00:00:46.667 --> 00:00:50.000
+Choose Far. The triangle count drops from 23,314 to 3,536.
+
+00:00:50.000 --> 00:00:55.500
+Return to Near. Export profile saves this model and its data.
+
+00:00:55.500 --> 00:01:00.333
+Try Deer, then choose Graze from the motion list.
+
+00:01:00.333 --> 00:01:03.667
+Switch to Ox to see the same motion on a different body.
+
+00:01:03.667 --> 00:01:07.533
+Use Open profile with the exported population.json to restore Alva.
+
+00:01:07.533 --> 00:01:11.000
+Choose Yard. The clock resumes where it stopped.
+
+00:01:11.000 --> 00:01:15.133
+For a clean group view, open crowd/studio.tscn and press F6.
+
+00:01:15.133 --> 00:01:19.233
+Press 2 for Walk and 3 for Run. Watch the front row.
+
+00:01:19.233 --> 00:01:24.000
+5,003 records, up to 24 active models. Press 0 for Auto.
+

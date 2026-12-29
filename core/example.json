@@ -1,0 +1,15 @@
+{
+  "adult_age": 20,
+  "elder_age": 62,
+  "max_age": 89,
+  "household_size": 4,
+  "masters": true,
+  "role_share": 60,
+  "professions": ["Imkerei", "Weberei", "Schäferei", "Fischerei", "Teestube"],
+  "classes": ["Stab", "Bogen"],
+  "animal_ages": {
+    "ox": [3, 15, 24],
+    "sheep": [2, 10, 16],
+    "deer": [2, 13, 22]
+  }
+}

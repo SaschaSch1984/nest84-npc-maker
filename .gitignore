@@ -1,0 +1,25 @@
+# Local Godot state
+.godot/
+.import/
+export_presets.cfg
+*.tmp
+*.log
+*.bin
+*.scn
+*.pck
+*.zip
+*.exe
+*.dll
+*.dylib
+*.so
+*.so.*
+*.app/
+*.gdextension
+/addons/
+/exports/
+/build/
+/reports/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -6,6 +6,14 @@ Generate a repeatable cast, adjust one character in 3D and follow a small workin
 
 **Release status** — Early preview (0.6 RC1), released under the [MIT License](LICENSE) by NEST84 / SaschaSch1984. See the [source and asset inventory](ORIGIN.md).
 
+## NPC AI and acknowledgements
+
+The courtyard uses a built-in, rule-based **offline NPC AI** written in GDScript. Each actor has its own needs, knowledge, household relationships and work history. The decision scheduler and a vocabulary of 32 task categories support different roles and individual choices; the demo implements a subset of those categories. The host resolves movement, stock, experience and completed deliveries. This is game AI, not a cloud service or a language model.
+
+**Optional integration: [LimboAI](https://github.com/limbonaut/limboai).** Our adapter can use LimboAI's behavior trees and hierarchical state machines to propose actions instead of the built-in selector. The default demo needs no plugin, and LimboAI is installed separately if you want to try it. The adapter does not replace the host's movement or accounting rules.
+
+**A sincere thank you to Serhii Snitsaruk and all LimboAI contributors** for making their excellent MIT-licensed Godot AI framework available to the community. LimboAI is their project, not ours. No LimboAI binaries or third-party assets are bundled in this release. See the [installation guide and upstream license notices](docs/LIMBOAI.md) and [our introduction and thank-you on the LimboAI forum](https://github.com/limbonaut/limboai/discussions/490).
+
 ## Quickstart
 
 1. Install Godot 4.8 Standard separately. Extract the archive to a new writable directory. Keep the directory layout intact.

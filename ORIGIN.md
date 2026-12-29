@@ -1,6 +1,6 @@
 # Source and asset provenance
 
-This is the 0.6 RC1 open-source preview. NEST84 / SaschaSch1984 licenses the first-party code, examples and documentation under the [MIT License](LICENSE). Separately installed third-party components and user-provided materials retain their own terms. This inventory records how the demo is made.
+This 0.6.1 candidate builds on the 0.6 RC1 preview that NEST84 / SaschaSch1984 published under the [MIT License](LICENSE). The 0.6.1 RC1 source preview is released under the same MIT license. Separately installed third-party components and user-provided materials retain their own terms. This inventory records how the demo is made.
 
 | Component | Origin and boundaries |
 | --- | --- |

@@ -1,10 +1,10 @@
 # NEST84 NPC Maker
 
-**0.6 RC1 · Godot 4.8 Standard · open-source preview**
+**0.6.1 RC1 · Godot 4.8 Standard · open-source preview**
 
 Generate a repeatable cast, adjust one character in 3D and follow a small working household through a simulated day. The demo builds its figures, animation and scenery locally from GDScript. No account, plugin, model download or network connection is needed to run it.
 
-**Release status** — Early preview (0.6 RC1), released under the [MIT License](LICENSE) by NEST84 / SaschaSch1984. See the [source and asset inventory](ORIGIN.md).
+**Release status** — Early preview (0.6.1 RC1), released under the [MIT License](LICENSE) by NEST84 / SaschaSch1984. See the [source and asset inventory](ORIGIN.md).
 
 ## NPC AI and acknowledgements
 
@@ -90,10 +90,25 @@ python3 tests/verify.py ../maker-evidence
 
 If the executable is named differently, append `--godot` and its absolute path. The suite runs the actual project entry, the workshop, generated rig round trips, movement, data validation, traffic, ledger replay, the external host and two identical 5,000-person exports. It writes local logs and generated files to the requested directory. The parity tests pin their reference inputs. Check an untouched copy before customizing them. The diagnostic `--fixed-fps` value controls simulation time only.
 
+## What changed in 0.6.1
+
+The [yard planner](life/traffic.gd) now reads 25 fixed direction vectors when it considers alternative places at the well. This keeps all 504 alternatives aligned with the Linux reference. A tiny difference in a reserved position previously changed a later waypoint and the distance an actor had travelled. The endpoint comparison, movement rules, receipt logic and historical test hashes are unchanged.
+
+This candidate has a separate Godot application data directory. Start with a fresh yard. An older Windows snapshot with a well reservation can fail the exact destination check.
+
+### Verification scope
+
+Both checks used Godot 4.8 Standard (build `6b1d9928d`) in headless mode with the built-in selector.
+
+- **Linux x86-64** — The full offline suite passed, including the comparison against the frozen 0.5 planner.
+- **Windows** — The same planner patch passed six targeted checks on the 0.6 RC1 base. These covered startup, the simulation, the ledger, traffic, swept movement and the external host. The full suite was not run on Windows. The frozen 0.5 planner still computes its own directions and may differ in the historical comparison.
+
+In the 5,100-tick yard replay, both platforms matched on 71,400 root positions, 249 receipts in order, 214,200 raw need values and the final state digest. At tick 1200 the same thirst value had different JSON spellings. The binary value was identical. These results apply to this replay and engine build.
+
 ## Known limits
 
 - The default yard has 14 actors in total. The camera can leave some as data only. The group preview has a different roster and a different cap.
 - The yard uses a flat, prearranged layout and finite stock. The separate host adapter supports **one mover** with stationary participants. The owning application must coordinate concurrent changes and resolve external overlap.
 - The 32 task categories define a vocabulary. Only a subset is enacted by this yard. Projecting data into the bridge never replaces the live demo roster automatically.
 - Batch creation and the default group import are synchronous. Large batches consume memory and can stall the interface. Staged model construction and import budgets are soft limits.
-- The verification target is Godot 4.8 Standard on Linux x86-64 in headless mode. Native rendering, visual layout on other systems, Windows, GPU performance and real-time frame rates remain unverified. No engine build, export templates or platform executables are supplied.
+- The headless checks do not establish general platform compatibility, rendering quality, GPU performance or frame rates. No engine build, export templates or platform executables are supplied.

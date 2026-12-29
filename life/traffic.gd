@@ -2,6 +2,36 @@ extends RefCounted
 ## Local flat-yard route reservations. No frame steering or physics queries.
 const R=[.23,.41,.44,.43,.39,.31,.45,.54,.25,.35,.56,.46,.43,1.15]
 const WELL=Vector2(0,-1.05)
+# Fixed float32 directions for the 14 yard slots and 12 well alternatives.
+# Preserve the original unreduced angle indices and their Linux 4.8 rounding.
+# Using index % 12 would move stands that have already been reserved.
+const WELL_AXES = [
+	Vector2(1.0, 0.0),
+	Vector2(0.8660253882408142, 0.5),
+	Vector2(0.4999999701976776, 0.866025447845459),
+	Vector2(-4.371138828673793e-08, 1.0),
+	Vector2(-0.5000000596046448, 0.8660253882408142),
+	Vector2(-0.8660253882408142, 0.5000000596046448),
+	Vector2(-1.0, -8.742277657347586e-08),
+	Vector2(-0.8660253882408142, -0.4999999701976776),
+	Vector2(-0.49999991059303284, -0.866025447845459),
+	Vector2(1.1924880638503055e-08, -1.0),
+	Vector2(0.49999991059303284, -0.866025447845459),
+	Vector2(0.8660253286361694, -0.5000001788139343),
+	Vector2(1.0, 1.7484555314695172e-07),
+	Vector2(0.8660253882408142, 0.5000000596046448),
+	Vector2(0.5, 0.8660253882408142),
+	Vector2(1.3907092011322675e-07, 1.0),
+	Vector2(-0.5000001788139343, 0.8660252690315247),
+	Vector2(-0.866025447845459, 0.49999988079071045),
+	Vector2(-1.0, -2.384976127700611e-08),
+	Vector2(-0.866025447845459, -0.4999999403953552),
+	Vector2(-0.5000001788139343, -0.8660253286361694),
+	Vector2(-2.900667084304587e-07, -1.0),
+	Vector2(0.49999964237213135, -0.8660256266593933),
+	Vector2(0.8660256266593933, -0.49999961256980896),
+	Vector2(1.0, 3.4969110629390343e-07),
+]
 const PAD=.105
 const PERIOD=6
 const STEP=.25
@@ -238,7 +268,7 @@ func _positions(kind:String,i:int,preferred:Vector2)->Array:
 			if i==13:choices.append_array([Vector2(0.,1.61),Vector2(1.82,1.1),Vector2(-1.82,1.1)])
 			for rad in [1.33,2.13,2.74]:
 				for j in 12:
-					choices.append(WELL+Vector2.from_angle((j+i)*PI/6.)*rad)
+					choices.append(WELL+WELL_AXES[j+i]*rad)
 		"home","store":
 			var x=6. if kind=="store" else -6.
 			for y in [-3.88,-1.65,-.48,-2.67]:

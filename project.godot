@@ -1,7 +1,7 @@
 config_version=5
 [application]
-config/name="NEST84 NPC Maker 0.6 RC1"
-config/version="0.6.0-rc.1"
+config/name="NEST84 NPC Maker 0.6.1 RC1"
+config/version="0.6.1-rc.1"
 run/main_scene="res://life/main.tscn"
 [display]
 window/size/viewport_width=1280
